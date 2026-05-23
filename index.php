@@ -1,11 +1,17 @@
 <?php
 
-require_once 'core/init.php';
+require_once __DIR__ . '/core/init.php';
 
-include 'templates/header.php';
+$page = $_GET['page'] ?? 'home';
 
-include 'modules/services.php';
+$page_file = __DIR__ . '/pages/' . $page . '.php';
 
-include 'templates/footer.php';
+if (!file_exists($page_file)) {
+
+    $page_file = __DIR__ . '/pages/404.php';
+
+}
+
+include __DIR__ . '/layouts/main.php';
 
 ?>

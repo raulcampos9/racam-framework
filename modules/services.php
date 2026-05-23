@@ -4,11 +4,21 @@ require_once __DIR__ . '/../data/services.php';
 
 ?>
 
-<section class="services">
+<section
+    class="services"
+    id="services">
 
     <div class="container">
 
-        <h2>Nuestros Servicios</h2>
+        <?php
+
+        $title = 'Nuestros Servicios';
+
+        $subtitle = 'Soluciones profesionales para tu negocio';
+
+        include __DIR__ . '/../components/section-title.php';
+
+        ?>
 
         <div class="services-grid">
 
